@@ -1,0 +1,16 @@
+../Core/Src/main.c:94:5:main	6
+../Core/Src/main.c:242:6:SystemClock_Config	3
+../Core/Src/main.c:284:13:MX_I2C1_Init	2
+../Core/Src/main.c:316:13:MX_GPIO_Init	1
+../Core/Src/main.c:333:9:I2C_Scan_For_MPU6050	5
+../Core/Src/main.c:356:9:MPU6050_Read_Register	1
+../Core/Src/main.c:363:6:MPU6050_Write_Register	1
+../Core/Src/main.c:368:9:MPU6050_Init	3
+../Core/Src/main.c:395:6:MPU6050_Read_Accel	1
+../Core/Src/main.c:405:6:MPU6050_Read_Gyro	1
+../Core/Src/main.c:415:7:MPU6050_Read_Temperature	1
+../Core/Src/main.c:424:7:accel_to_g	1
+../Core/Src/main.c:429:7:gyro_to_dps	1
+../Core/Src/main.c:434:6:update_display	1
+../Core/Src/main.c:477:6:LED_Blink	1
+../Core/Src/main.c:490:6:Error_Handler	1
